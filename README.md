@@ -1,3 +1,5 @@
+**Edit:** ***this is generally outdated - but was helpful at the time*** 
+
 # Claude Code Best Practices
 
 A collection of patterns and techniques for getting better results from Claude Code.
